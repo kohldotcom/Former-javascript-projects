@@ -1,5 +1,5 @@
 //patience sort
-
+//leetcode 300
 var lengthOfLIS = function(nums) {
     let piles = [];
 	loop1: for (let a=1; a<nums.length; a++){
