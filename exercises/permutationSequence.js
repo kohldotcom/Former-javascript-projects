@@ -1,3 +1,4 @@
+//leetcode 60
 function getPermutation(n, k) {
     function factorial(m){
 		if (m==1 || m==0){return 1;};
