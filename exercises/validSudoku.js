@@ -1,3 +1,4 @@
+//leetcode 36
 function isValidSudoku(board) {
     let squares = [[0, 0], [0, 1], [0, 2], [1, 0], [1, 1], [1, 2], [2, 0], [2, 1], [2, 2]];
 	loop1: for (let i=0; i<board.length; i++){
