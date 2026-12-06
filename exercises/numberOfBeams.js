@@ -1,3 +1,4 @@
+//leetcode 2125
 var numberOfBeams = function(bank) {
     let count = 0;
     let array = [];
