@@ -1,3 +1,4 @@
+//leetcode 67
 function addBinary(a, b) {
     let arrA = []; let arrB = []; let answer = '';
 	for (i=0; i<Math.max(a.length, b.length); i++){
