@@ -1,3 +1,4 @@
+//leetcode 1652
 function decrypt(code, k) {
     let solution = [];
     for (a=0; a<code.length; a++){
