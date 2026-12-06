@@ -1,3 +1,4 @@
+//leetcode 7
 function reverse(x) {
    if (x>=2**31 || x<-(2**31)){return 0;};
    let sign = 1; let num = '';
