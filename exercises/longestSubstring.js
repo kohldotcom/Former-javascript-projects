@@ -1,3 +1,4 @@
+//leetcode 3
 function lengthOfLongestSubstring(s){
     let length = 0; let i, j;
     function checkString(start, end){
