@@ -1,3 +1,4 @@
+//leetcode 771
 function numJewelsInStones(jewels, stones) {
     let count = 0; let last = [0,0]; let isJewel;
     for (i=0; i<stones.length; i++){
