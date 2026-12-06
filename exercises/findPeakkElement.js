@@ -1,3 +1,4 @@
+//leetcode 162
 function findPeakElement(nums) {
     if (nums.length==1){return 0;};
     let low = 0;
