@@ -1,3 +1,4 @@
+//leetcode 290
 function wordPattern(pattern, s) {
     let pArr = pattern.split('');
     let sArr = s.split(' ');
